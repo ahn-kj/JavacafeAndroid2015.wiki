@@ -1,11 +1,11 @@
-# Javacafe 2015<br> 실전 안드로이드 스터디 1주차
-![ccl](https://rv.wkcdn.net/http://rigvedawiki.net/r1/pds/_ed_81_ac_eb_a6_ac_ec_97_90_ec_9d_b4_ed_8b_b0_eb_b8_8c_20_ec_bb_a4_eb_a8_bc_ec_a6_88_20_eb_9d_bc_ec_9d_b4_ec_84_a0_ec_8a_a4/CC-BY-NC-ND.png)
+# Javacafe 2015<br> 실전 안드로이드 스터디 1주차  
+![ccl](https://rv.wkcdn.net/http://rigvedawiki.net/r1/pds/_ed_81_ac_eb_a6_ac_ec_97_90_ec_9d_b4_ed_8b_b0_eb_b8_8c_20_ec_bb_a4_eb_a8_bc_ec_a6_88_20_eb_9d_bc_ec_9d_b4_ec_84_a0_ec_8a_a4/CC-BY-NC-ND.png)  
 creator : rnlwjd0613@gmail.com, akj61300@naver.com
 <br>
 
 **스터디 일자 : 2015년 03월 28일 10시 30분**  
 **팀장 : 안귀정**  
-**참여인원 : 안귀정, 유미령, 우원택, 신윤희, 최영헌, 하태석, 홍성남, 엄주영 (8명)**
+**참여인원 : 안귀정, 유미령, 우원택, 신윤희, 최영헌, 하태석, 홍성남, 엄주영 (8명)**  
 ![photo](http://postfiles5.naver.net/20150328_4/akj61300_14275235785254MM7n_PNG/%BD%BA%C5%A9%B8%B0%BC%A6_2015-03-28_%BF%C0%C8%C4_3.18.41.png?type=w2)
 
 
@@ -156,30 +156,30 @@ Android Studio 설치
 
 ### 프로젝트 생성과 Hello World 실행해보기
 
-![create_project](http://postfiles15.naver.net/20150326_270/akj61300_1427358301878j8ohD_PNG/image04.png?type=w2)
+![create_project](http://postfiles15.naver.net/20150326_270/akj61300_1427358301878j8ohD_PNG/image04.png?type=w2)  
 Android Studio 실행 후 Start a new Android Studio Project 클릭.
 
-![configure project](http://postfiles9.naver.net/20150326_8/akj61300_1427358894974PJc2D_JPEG/Create_New_Project.jpg?type=w2)
+![configure project](http://postfiles9.naver.net/20150326_8/akj61300_1427358894974PJc2D_JPEG/Create_New_Project.jpg?type=w2)  
 
 Application name Company Domain 을 적으면 자동으로 package name 이 생성됩니다. 예제 스크린 샷에서는 보통 회사 도메인을 개발자계정 아이디를 사용하면 유니크한 패키지 네임을 얻을 수 있습니다. 예제 어플은 오늘의 점심메뉴 어플로 할것이라서 콩글리시로 TodayLunch 라고 지었습니다.
 > 패키지 이름은 어플의 고유한 식별자가 되므로 **반드시 유니크** 할 수 있도록 Appliction 이름과 도메인 이름을 설정합니다.
 
-![run_on_app](http://postfiles14.naver.net/20150326_269/akj61300_1427359813966XExMs_PNG/image11.png?type=w2)
+![run_on_app](http://postfiles14.naver.net/20150326_269/akj61300_1427359813966XExMs_PNG/image11.png?type=w2)  
 어플이 실행 될 타겟 장치를 선택합니다. 스터디에서는 시간 관계상 폰과 태블릿만 다룰 것이므로 해당부분만 체크합니다.  
 Minimum SDK는 어플이 지원하는 가장 최하위 버전의 안드로이드 입니다. 여기서는 기본 선택인 API 14 를 선택 합니다.
 > Minimum SDK 버전보다 낮은 안드로이드 장치에서는 어플이 실행되지 않으며 마켓에서도 검색 되지 않습니다. API 14 를 선택하면 현재 90.4% 의 장치를 호환합니다. 각 API 레벨마다 현재 호환 가능한 장치의 퍼센테이지를 하단에서 확인 가능합니다.  
 
-![activity_template](http://postfiles13.naver.net/20150326_108/akj61300_1427360909653tyXE8_PNG/image03.png?type=w2)
+![activity_template](http://postfiles13.naver.net/20150326_108/akj61300_1427360909653tyXE8_PNG/image03.png?type=w2)  
 기본으로 실행될 Activity 의 템플릿을 선택합니다. 여기서는 최대한 간단하게 만들 것이므로 Blank Activity 를 선택합니다.
 
-![activity_name_create](http://postfiles14.naver.net/20150326_29/akj61300_1427361385560Sdtod_PNG/image10.png?type=w2)
+![activity_name_create](http://postfiles14.naver.net/20150326_29/akj61300_1427361385560Sdtod_PNG/image10.png?type=w2)  
 기본으로 실행 될 Activity 의 이름을 설정합니다. 액티비티 이름에 따라 자동으로 레이아웃과 메뉴의 XML 코드가 생성됩니다. 
 Finish 를 눌러 프로젝트를 생성합니다.
 
-![app_run_hello](http://postfiles1.naver.net/20150326_96/akj61300_1427362206220KypgJ_JPEG/run_hello.jpg?type=w2)
+![app_run_hello](http://postfiles1.naver.net/20150326_96/akj61300_1427362206220KypgJ_JPEG/run_hello.jpg?type=w2)  
 프로젝트 생성 후 상단 run 'app' 버튼을 클릭하면 빌드 후 어플이 실행됩니다.
 
-![hello_world](http://postfiles15.naver.net/20150326_286/akj61300_1427365218396XcKp9_PNG/HelloWorldRun.png?type=w2)
+![hello_world](http://postfiles15.naver.net/20150326_286/akj61300_1427365218396XcKp9_PNG/HelloWorldRun.png?type=w2)  
 
 ### 프로젝트 구조 설명
 ![project_structure](http://postfiles13.naver.net/20150327_268/akj61300_1427420158967GQ3eS_PNG/project_structure.png?type=w2)
@@ -338,28 +338,28 @@ View 는 자신의 영역과 실제로 Content 를 Drawing 하는 영역이 있�
 
 * View 영역을 더블클릭하여 텍스트 변경
 
-![title_make2](http://postfiles14.naver.net/20150327_141/akj61300_1427446416492nOGar_PNG/%BD%BA%C5%A9%B8%B0%BC%A6_2015-03-27_%BF%C0%C8%C4_5.52.50.png?type=w2)
+![title_make2](http://postfiles14.naver.net/20150327_141/akj61300_1427446416492nOGar_PNG/%BD%BA%C5%A9%B8%B0%BC%A6_2015-03-27_%BF%C0%C8%C4_5.52.50.png?type=w2)  
 뷰를 더블 클릭하게 되면 id 와 텍스트를 편집 가능합니다. id 는 상대적인 배치를 하거나 소스에서 해당 뷰를 찾기 위해 레이아웃 내에서 고유해야 합니다. 여기서는 text 만 변경합니다. 
 
 
 * TextFields --> Plain Text 를 가운데 위치에 드래그 앤 드랍
 
-![make_textfield](http://postfiles8.naver.net/20150327_295/akj61300_1427447122028ScnsC_PNG/textfield_make.png?type=w2)
+![make_textfield](http://postfiles8.naver.net/20150327_295/akj61300_1427447122028ScnsC_PNG/textfield_make.png?type=w2)  
 
 * 가장 자리를 양옆으로 끌어당겨 사이즈 확대
 
-![field_resize](http://postfiles9.naver.net/20150327_8/akj61300_1427447269740aE4ee_PNG/%BD%BA%C5%A9%B8%B0%BC%A6_2015-03-27_%BF%C0%C8%C4_6.07.13.png?type=w2)
+![field_resize](http://postfiles9.naver.net/20150327_8/akj61300_1427447269740aE4ee_PNG/%BD%BA%C5%A9%B8%B0%BC%A6_2015-03-27_%BF%C0%C8%C4_6.07.13.png?type=w2)  
 
 * EditText 영역을 선택 후 Properties 창에서 hint 입력 
 
-![typename](http://postfiles12.naver.net/20150327_11/akj61300_1427447429151riDve_PNG/typename.png?type=w2)
+![typename](http://postfiles12.naver.net/20150327_11/akj61300_1427447429151riDve_PNG/typename.png?type=w2)  
 
 * Button 을 EditText 하단에 위치 후 사이즈를 EditText 와 같게 조정
 
-![makeButton](http://postfiles12.naver.net/20150327_251/akj61300_1427447600809Tjhbi_PNG/makeButton.png?type=w2)
+![makeButton](http://postfiles12.naver.net/20150327_251/akj61300_1427447600809Tjhbi_PNG/makeButton.png?type=w2)  
 
 * Button 을 더블클릭후 텍스트 변경
-![buttonText](http://postfiles2.naver.net/20150327_177/akj61300_1427447701186JOSa9_PNG/%BD%BA%C5%A9%B8%B0%BC%A6_2015-03-27_%BF%C0%C8%C4_6.14.22.png?type=w2)
+![buttonText](http://postfiles2.naver.net/20150327_177/akj61300_1427447701186JOSa9_PNG/%BD%BA%C5%A9%B8%B0%BC%A6_2015-03-27_%BF%C0%C8%C4_6.14.22.png?type=w2)  
 
 ### 레이아웃 XML 과 소스의 연결
 자동 생성된 MainActivity.java 는 3 개의 메소드가 이미 구현되어 있습니다.
