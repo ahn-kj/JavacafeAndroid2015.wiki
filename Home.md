@@ -179,7 +179,7 @@ Finish 를 눌러 프로젝트를 생성합니다.
 ![app_run_hello](http://postfiles1.naver.net/20150326_96/akj61300_1427362206220KypgJ_JPEG/run_hello.jpg?type=w2)  
 프로젝트 생성 후 상단 run 'app' 버튼을 클릭하면 빌드 후 어플이 실행됩니다.
 
-![hello_world](http://postfiles15.naver.net/20150326_286/akj61300_1427365218396XcKp9_PNG/HelloWorldRun.png?type=w2)  
+![hello_world](http://postfiles1.naver.net/20150328_240/akj61300_1427527746075HcJGu_PNG/hello.png?type=w2)  
 
 ### 프로젝트 구조 설명
 ![project_structure](http://postfiles13.naver.net/20150327_268/akj61300_1427420158967GQ3eS_PNG/project_structure.png?type=w2)
@@ -526,7 +526,6 @@ public class MainActivity extends ActionBarActivity {
     }
 }
 ```
-
 
 
 
