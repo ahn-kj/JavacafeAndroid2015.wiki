@@ -159,7 +159,7 @@ Android Studio 설치
 ![create_project](http://postfiles15.naver.net/20150326_270/akj61300_1427358301878j8ohD_PNG/image04.png?type=w2)  
 Android Studio 실행 후 Start a new Android Studio Project 클릭.
 
-![configure project](http://postfiles9.naver.net/20150326_8/akj61300_1427358894974PJc2D_JPEG/Create_New_Project.jpg?type=w2)  
+![configure project](http://postfiles12.naver.net/20150328_267/akj61300_1427526632824964pn_PNG/%BD%BA%C5%A9%B8%B0%BC%A6_2015-03-28_%BF%C0%C8%C4_3.39.39.png?type=w2)  
 
 Application name Company Domain 을 적으면 자동으로 package name 이 생성됩니다. 예제 스크린 샷에서는 보통 회사 도메인을 개발자계정 아이디를 사용하면 유니크한 패키지 네임을 얻을 수 있습니다. 예제 어플은 오늘의 점심메뉴 어플로 할것이라서 콩글리시로 TodayLunch 라고 지었습니다.
 > 패키지 이름은 어플의 고유한 식별자가 되므로 **반드시 유니크** 할 수 있도록 Appliction 이름과 도메인 이름을 설정합니다.
@@ -176,13 +176,13 @@ Minimum SDK는 어플이 지원하는 가장 최하위 버전의 안드로이드
 기본으로 실행 될 Activity 의 이름을 설정합니다. 액티비티 이름에 따라 자동으로 레이아웃과 메뉴의 XML 코드가 생성됩니다. 
 Finish 를 눌러 프로젝트를 생성합니다.
 
-![app_run_hello](http://postfiles1.naver.net/20150326_96/akj61300_1427362206220KypgJ_JPEG/run_hello.jpg?type=w2)  
+![app_run_hello](http://postfiles11.naver.net/20150328_10/akj61300_1427528566584D5JYQ_PNG/run_app.png?type=w2)  
 프로젝트 생성 후 상단 run 'app' 버튼을 클릭하면 빌드 후 어플이 실행됩니다.
 
 ![hello_world](http://postfiles1.naver.net/20150328_240/akj61300_1427527746075HcJGu_PNG/hello.png?type=w2)  
 
 ### 프로젝트 구조 설명
-![project_structure](http://postfiles13.naver.net/20150327_268/akj61300_1427420158967GQ3eS_PNG/project_structure.png?type=w2)
+![project_structure](http://postfiles12.naver.net/20150328_43/akj61300_14275287508784XmLi_PNG/struct_project.png?type=w2)
 
 * manifests
 AndroidManifest.xml 과 같은 manifest 파일이 들어가게 됩니다.
@@ -280,7 +280,7 @@ RelativeLayout 은 포함하고 있는 Children View 들과 Parent View 의 서�
 
 다음 그림은 RelativeLayout 을 사용하여 뷰를 배치한 샘플입니다.
 
-![relative_layout_describe](http://postfiles5.naver.net/20150327_196/akj61300_1427436018728R4qPq_PNG/relativelayout_ex.png?type=w2)
+![relative_layout_describe](http://postfiles14.naver.net/20150328_189/akj61300_14275289365027EbAg_PNG/relativelayout_ex02.png?type=w2)
 
 그림에서는 Parent View 와 이미 있는 Children View 를 기준으로 배치가 되어있습니다. Relative Layout 에서 뷰를 배치하는 방법은 크게 Parent View 를 기준으로 삼는 것과 ViewGroup 내부의 다른 Children View 를 기준으로 배치하는 방법이 있습니다.
 
@@ -338,17 +338,17 @@ View 는 자신의 영역과 실제로 Content 를 Drawing 하는 영역이 있�
 
 * View 영역을 더블클릭하여 텍스트 변경
 
-![title_make2](http://postfiles14.naver.net/20150327_141/akj61300_1427446416492nOGar_PNG/%BD%BA%C5%A9%B8%B0%BC%A6_2015-03-27_%BF%C0%C8%C4_5.52.50.png?type=w2)  
+![title_make2](http://postfiles7.naver.net/20150328_150/akj61300_1427529106803vTyOs_PNG/text.png?type=w2)  
 뷰를 더블 클릭하게 되면 id 와 텍스트를 편집 가능합니다. id 는 상대적인 배치를 하거나 소스에서 해당 뷰를 찾기 위해 레이아웃 내에서 고유해야 합니다. 여기서는 text 만 변경합니다. 
 
 
 * TextFields --> Plain Text 를 가운데 위치에 드래그 앤 드랍
 
-![make_textfield](http://postfiles8.naver.net/20150327_295/akj61300_1427447122028ScnsC_PNG/textfield_make.png?type=w2)  
+![make_textfield](http://postfiles8.naver.net/20150328_295/akj61300_1427529331628DMXe7_PNG/la02.png?type=w2)  
 
 * 가장 자리를 양옆으로 끌어당겨 사이즈 확대
 
-![field_resize](http://postfiles9.naver.net/20150327_8/akj61300_1427447269740aE4ee_PNG/%BD%BA%C5%A9%B8%B0%BC%A6_2015-03-27_%BF%C0%C8%C4_6.07.13.png?type=w2)  
+![field_resize](http://postfiles10.naver.net/20150328_105/akj61300_1427529433506iznzj_PNG/la03.png?type=w2)  
 
 * EditText 영역을 선택 후 Properties 창에서 hint 입력 
 
@@ -356,7 +356,7 @@ View 는 자신의 영역과 실제로 Content 를 Drawing 하는 영역이 있�
 
 * Button 을 EditText 하단에 위치 후 사이즈를 EditText 와 같게 조정
 
-![makeButton](http://postfiles12.naver.net/20150327_251/akj61300_1427447600809Tjhbi_PNG/makeButton.png?type=w2)  
+![makeButton](http://postfiles9.naver.net/20150328_40/akj61300_1427529833981nOkVA_PNG/la04.png?type=w2)  
 
 * Button 을 더블클릭후 텍스트 변경
 ![buttonText](http://postfiles2.naver.net/20150327_177/akj61300_1427447701186JOSa9_PNG/%BD%BA%C5%A9%B8%B0%BC%A6_2015-03-27_%BF%C0%C8%C4_6.14.22.png?type=w2)  
@@ -429,7 +429,7 @@ button.setOnClickListener(new View.OnClickListener() {
 
 안쓰이는 코드는 과감하게 지워줍니다.
 이제 어플을 실행 후 버튼을 클릭하면 토스트 메세지를 확인 가능합니다.
-![toastRun](http://postfiles15.naver.net/20150327_62/akj61300_1427449966654Ci9BI_PNG/toastrun.png?type=w2)
+![toastRun](http://postfiles14.naver.net/20150328_269/akj61300_1427530182038BWDjb_PNG/la07.png?type=w2)
 
 현재는 토스트 메세지를 보여주지만 버튼이 클릭되었을때 해야하는 작업은 다음과 같습니다.
 * EditText 의 문자열을 가져온다.
@@ -526,6 +526,10 @@ public class MainActivity extends ActionBarActivity {
     }
 }
 ```
+
+실행화면
+![run_week1](http://postfiles4.naver.net/20150328_35/akj61300_1427530447466UqMSi_PNG/week1_run.png?type=w2)
+
 
 
 
