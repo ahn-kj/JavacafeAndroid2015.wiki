@@ -188,10 +188,3 @@ BitBucket 에 javacafeandroid 계정으로 Git 원격 저장소 생성
 [https://bitbucket.org/](https://bitbucket.org/)
 
 
-
-## 다음 주 할 것
-
-* 새로운 앱 만들기 위한 준비과정 (퀴즈어플)
-* Activity
-* Fragment
-* ListView
