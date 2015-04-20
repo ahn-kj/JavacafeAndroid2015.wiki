@@ -9,6 +9,7 @@
 ## 이번 주에 할 것
 * 어플 광고로 수익 얻기
 * 결과 어플 공유
+* 이후 공동 작업을 위한 Git Remote 저장소 생성
 
 ## 어플 광고로 수익 얻기
 무료 어플로 마켓에 배포를 하는 경우 수익을 얻기 위하여 어플 내에 광고를 삽입하는 경우가 많습니다. 
@@ -169,6 +170,14 @@ Today Where to go?
 
 결과화면
 <img src="https://lh3.googleusercontent.com/3db576Ov6M-_GZR9XswtWsNm8HiB6tlB5_EwcHA-M9Hd_jP-cnM8kVngnSwIAmbEumOi=h900-rw" width="400px" />
+
+## Git Remote 저장소
+
+### BitBucket Private 저장소 생성 
+BitBucket 에 javacafeandroid 계정으로 Git 원격 저장소 생성 
+[https://bitbucket.org/](https://bitbucket.org/)
+
+
 
 ## 다음 주 할 것
 
