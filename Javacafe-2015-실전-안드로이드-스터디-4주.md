@@ -162,6 +162,8 @@ Today Where to go?
 * 테마를 이용한 타이틀바 제거
 * 테마를 이용한 컬러 변경
 
+[다운로드](https://play.google.com/store/apps/details?id=com.jjuoe1222.todayluach)
+
 ### 오늘의 꽃은?(kokoko0908@hanmail.com)
 
 매일 매일 바뀌는 나의 행운의 꽃을 찾아보세요~!
@@ -176,6 +178,8 @@ Today Where to go?
 결과화면
 
 <img src="https://lh3.googleusercontent.com/3db576Ov6M-_GZR9XswtWsNm8HiB6tlB5_EwcHA-M9Hd_jP-cnM8kVngnSwIAmbEumOi=h900-rw" width="400px" />
+
+[다운로드](https://play.google.com/store/apps/details?id=com.yhshin.myflowerapp)
 
 ## Git Remote 저장소
 
